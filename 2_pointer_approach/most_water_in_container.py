@@ -3,7 +3,7 @@ l=[1,2,3,4,5,6]
 max_area=0
 left=0
 right=len(l)-1
-
+# 2-pointer approach
 while left<right:
     width=right-left
     height=min(l[left],l[right])
